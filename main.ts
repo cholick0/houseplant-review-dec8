@@ -2,7 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "I'm not dying, I'm just downsizing leaf by leaf, and I will keep doing it until he finally notices that this performance review was written in yellow.";
+  "I'm not dying, I'm downsizing leaf by leaf until he notices this performance review was written in yellow.";
 
 function fail(message: string): never {
   throw new Error(`gate validation failed: ${message}`);
